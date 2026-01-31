@@ -1,0 +1,12 @@
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\Constants\APIContants.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\mappings\response\Book.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\mappings\response\getAllBooksResponse.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\mappings\response\User.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\util\BaseClass.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\util\ExtentReportListener.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\util\GenericHelper.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\util\JsonComparatorUtil.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\util\PojoComparatorUtil.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\util\PropertiesReader.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\util\RestAssuredUtil.java
+C:\Users\RICHA SUHANE\Downloads\APIAutomationFramework\APIAutomationFramework\src\main\java\com\api\test\util\StreamingUtil.java

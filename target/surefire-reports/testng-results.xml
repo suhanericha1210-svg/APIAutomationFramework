@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-31T11:29:20Z" name="Surefire suite" finished-at="2026-01-31T11:29:22Z" duration-ms="1909">
+    <groups>
+    </groups>
+    <test started-at="2026-01-31T11:29:20Z" name="Surefire test" finished-at="2026-01-31T11:29:22Z" duration-ms="1909">
+      <class name="com.api.test.GetBooksTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.api.test.GetBooksTest@7308ffff]" started-at="2026-01-31T16:59:21Z" name="setUp" finished-at="2026-01-31T16:59:21Z" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="getAllBooksData()[pri:0, instance:com.api.test.GetBooksTest@7308ffff]" started-at="2026-01-31T16:59:21Z" name="getAllBooksData" finished-at="2026-01-31T16:59:22Z" duration-ms="1257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllBooksData -->
+      </class> <!-- com.api.test.GetBooksTest -->
+      <class name="com.api.test.CompareTwoUsersResponseTest">
+        <test-method signature="CompareTwoUsersUsingComparator()[pri:0, instance:com.api.test.CompareTwoUsersResponseTest@537c8c7e]" started-at="2026-01-31T16:59:20Z" name="CompareTwoUsersUsingComparator" finished-at="2026-01-31T16:59:20Z" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CompareTwoUsersUsingComparator -->
+        <test-method signature="compareUser1AndUser2DirectApproach()[pri:0, instance:com.api.test.CompareTwoUsersResponseTest@537c8c7e]" started-at="2026-01-31T16:59:20Z" name="compareUser1AndUser2DirectApproach" finished-at="2026-01-31T16:59:20Z" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- compareUser1AndUser2DirectApproach -->
+        <test-method signature="compareUser1AndUser2UsingPojoGenericApproach()[pri:0, instance:com.api.test.CompareTwoUsersResponseTest@537c8c7e]" started-at="2026-01-31T16:59:20Z" name="compareUser1AndUser2UsingPojoGenericApproach" finished-at="2026-01-31T16:59:21Z" duration-ms="279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- compareUser1AndUser2UsingPojoGenericApproach -->
+        <test-method signature="compareUser1AndUser2UsingPojoReflectionUtility()[pri:0, instance:com.api.test.CompareTwoUsersResponseTest@537c8c7e]" started-at="2026-01-31T16:59:21Z" name="compareUser1AndUser2UsingPojoReflectionUtility" finished-at="2026-01-31T16:59:21Z" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- compareUser1AndUser2UsingPojoReflectionUtility -->
+        <test-method signature="compareUser1AndUser2UsingUtility()[pri:0, instance:com.api.test.CompareTwoUsersResponseTest@537c8c7e]" started-at="2026-01-31T16:59:21Z" name="compareUser1AndUser2UsingUtility" finished-at="2026-01-31T16:59:21Z" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- compareUser1AndUser2UsingUtility -->
+        <test-method signature="testLargeData()[pri:0, instance:com.api.test.CompareTwoUsersResponseTest@537c8c7e]" started-at="2026-01-31T16:59:21Z" name="testLargeData" finished-at="2026-01-31T16:59:21Z" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLargeData -->
+      </class> <!-- com.api.test.CompareTwoUsersResponseTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

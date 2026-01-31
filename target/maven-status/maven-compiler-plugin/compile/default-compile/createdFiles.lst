@@ -1,0 +1,15 @@
+com\api\test\Constants\APIContants.class
+com\api\test\util\StreamingUtil.class
+com\api\test\util\RestAssuredUtil.class
+com\api\test\util\PojoComparatorUtil.class
+com\api\test\mappings\response\User$Geo.class
+com\api\test\util\JsonComparatorUtil.class
+com\api\test\mappings\response\User$Company.class
+com\api\test\mappings\response\User.class
+com\api\test\mappings\response\getAllBooksResponse.class
+com\api\test\util\ExtentReportListener.class
+com\api\test\util\BaseClass.class
+com\api\test\mappings\response\Book.class
+com\api\test\mappings\response\User$Address.class
+com\api\test\util\GenericHelper.class
+com\api\test\util\PropertiesReader.class
